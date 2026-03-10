@@ -1,0 +1,12 @@
+pdfplumber
+pytesseract
+spacy
+beautifulsoup4
+requests
+pandas
+numpy
+scikit-learn
+python-docx
+streamlit
+openai
+google-generativeai
